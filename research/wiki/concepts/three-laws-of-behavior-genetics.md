@@ -1,0 +1,7 @@
+# Three laws of behavior genetics
+
+[[turkheimer-2000-three-laws]] F025 is KEEP. Current Directions in Psychological Science 9(5):160 prints: all human behavioral traits are heritable; the effect of being raised in the same family is smaller than the effect of genes; a substantial portion of the variation in complex human behavioral traits is not accounted for by the effects of genes or families. The same page says the author is not defending the laws against exceptions. F026 is KEEP: page 162 says that after genes and shared family effects, around 50% of the differences among siblings is left unexplained, and calls that remainder the nonshared environment.
+
+[[polderman-2015-twin-meta]] F027–F029 are KEEP. In only 3 of 28 domains were most studies inconsistent with 2rDZ = rMZ: activities 35%, reproduction 44%, and dermatological 45% (advance-online PDF page 6). Supplementary Table 16 puts cell c2 at 0.674 against h2 0.149. Personality rMZ is 0.470, so the unshared remainder is about 53% only by subtraction. [[chabris-2015-fourth-law]] F030 is KEEP. The 2015 introduction reprints the three laws and says they remain an accurate broad-brush summary. The accepted manuscript says "fourteen years later." The published HTML says "15 years later" and cites Polderman et al. 2015. The first-law bracket is the 2015 authors' gloss. F031 stays dropped: neither text withdraws a 2000 law.
+
+Person: [[eric-turkheimer]].

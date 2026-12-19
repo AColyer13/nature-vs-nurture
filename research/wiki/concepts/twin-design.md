@@ -1,0 +1,31 @@
+# Twin design
+
+Comparison of monozygotic and dizygotic twins, reared together or apart, used to partition resemblance. The legacy pages do not re-derive the model.
+
+Primary ledger pages: [[polderman-2015-twin-meta]], [[bouchard-1990-mistra]], [[bouchard-2023-mistra-reply]]. On the 1990 page, the MZA WAIS correlation is 0.69 ± 0.07 (n = 48), read by the authors as about 70% of IQ variance only if shared environment is negligible. The DZA pairs are not in the 1990 tables. [[johnson-2007-vpr-mistra]] Table 3 later prints Raven correlations of .55 for 74 MZA pairs and .42 for 52 DZA pairs. The same table's WAIS block is eleven subtests, not a full-scale correlation. The paper's mean full-scale WAIS in that 126-pair sample is 109.6 (SD 11.8) before the Flynn adjustment and 101.2 (SD 14.8) after it. [[johnson-2011-mistra-data]] later prints 109.7 and 101.3 for the ability-score file (127 twin pairs, 2 triplet sets, plus spouses and other relatives). The tenth differs; the ranges and standard deviations match. That 2011 Table 2 is a test correlation matrix, not an MZA or DZA correlation. [[dalmaijer-2020-twin-simulation]] V006 is KEEP and F012 stays dropped. In the 28 August 2020 preprint, a 10% gene-environment confound overestimated structural-equation heritability by 23.1 percentage points. The preprint does not recompute the Polderman all-trait figure of 0.488. The critique whose numeric DZA comparison was dropped is [[joseph-2022-mistra-reevaluation]]. [[bouchard-1990-special-abilities]] prints an earlier MZA–DZA comparison for special abilities, not for full-scale WAIS: 49 MZA and 25 DZA sets, Hawaii Battery mean r 0.45 and 0.34, model mean h 0.47 (V015, V016).
+
+[[figlio-2017-florida-ses]] uses a different comparison. Zygosity is not in the Florida file. Opposite-sex pairs are dizygotic, and same-sex pairs are a mix. Table 1 fixes relatedness at 0.76 in grades 3–5 and 0.77 in grades 6–8.
+
+[[haworth-2010-g-age]] is reared-together twins, not a reared-apart WAIS table. Table 2 prints combined MZ r = 0.76 (n = 4,809) and DZ r = 0.49 (N = 5,880). Table 3 then splits A by age: 0.41, 0.55, and 0.66. It does not print MZA 0.62 or DZA 0.50.
+
+[[davis-2009-teds-g]] is also reared together. Table 1 of the PMC author manuscript prints age-2 monozygotic r = .91 on 1,633 pairs and dizygotic r = .78 on 3,208 pairs, and a middle-childhood principal-component pair of .82 and .55. Table 2's .62 is a heritability, not an MZA correlation.
+
+[[mcclearn-1997-age-80]] is also reared together. Science 276:1562 prints a model heritability of 62% for a principal component, not a reared-apart correlation. Note 32 prints WAIS short-form correlations of 0.68 identical and 0.41 fraternal. That pair is not MZA 0.62 and DZA 0.50.
+
+[[sundet-2005-height-iq]] is reared together as well. Table 2 prints a monozygotic correlation of .81 and a dizygotic correlation of .51 for a military general-ability composite, on 1,181 and 1,412 male pairs. Table 3 then prints a² = .64 and c² = .18. The .81 is not a reared-apart WAIS correlation.
+
+[[sundet-1988-secular]] is an earlier cut of the same kind of file. Intelligence 12:52 prints rMZ = .83 and rDZ = .51 on 757 and 1,093 male pairs, and h² = .68 with c² = .16. Table 3's .84 is 88 monozygotic pairs born 1931–1935. Page 50's r = .73 is that composite against WAIS IQ in 48 people, not a twin correlation.
+
+[[briley-tucker-drob-2013]] is also reared together. The Method counts 4,047 monozygotic, 7,169 dizygotic, 141 adoptive-sibling, and 143 nonadoptive-sibling pairs. Table 2 then regresses within-study change in a² on the gap between assessments. The primary time coefficient is 0.028. That is not an MZA or DZA correlation.
+
+[[devlin-1997-heritability-iq]] pools earlier kinship studies rather than reporting one twin sample. Table 2's weighted averages are 0.85 for monozygotic twins reared together and 0.74 for monozygotic twins reared apart. The preferred model then assigns 0.20 of twin covariance to a maternal term and 0.48 to broad-sense heritability. Those averages are not a Minnesota full-scale WAIS correlation. [[bouchard-1981-familial-iq]] is an earlier pass over the kinship literature. Figure 1 prints .86 for 4,672 monozygotic pairs reared together and .72 for 65 reared-apart pairs after Burt was removed. The reared-apart median on that row is .67. Neither correlation is a full-scale MZA or DZA WAIS figure.
+
+[[vinkhuyzen-2012-assortative-iq]] prints full-scale WAIS correlations, and they are not the missing MZA and DZA pair. The Results section gives monozygotic r = .82 and dizygotic or sibling r = .37. The Figure 2 caption gives the spousal correlation as .37. Table 1's 1,314 people include parents, spouses, and offspring. Non-parental shared environment is estimated at 0% in the full phenotypic-assortment model and can be dropped.
+
+[[bouchard-2009-spearman-g]] Table II is a five-study MZA compilation, not a DZA column and not full-scale WAIS 0.62 and 0.50. The printed weighted average is 0.74 on 187 pairs. One row is USA 2007, 0.73 on 74 pairs. [[johnson-2007-vpr-mistra]] Table 3 prints Raven .55 for those 74 pairs. The two correlations stay contested.
+
+[[johnson-2005-school-grades]] is reared together as well. Page 394 prints 376 boy pairs and 424 girl pairs. Table 5 prints WISC intraclass correlations of .78 and .53 for girls and .74 and .56 for boys, and its boy counts are 253 and 121 rather than 254 and 122. Table 6's .67 is a latent Ability proportion, not an MZA correlation.
+
+[[benyamin-2005-scottish-mht]] is reared together, and zygosity was not observed. Same-sex pairs are a mixture. Table 2.2 weights that mixture at 0.45 monozygotic among same-sex pairs. Table 2.3 then prints a combined same-sex correlation of 0.69 and an opposite-sex correlation of 0.60. Those are not monozygotic and dizygotic correlations. The mixture model on thesis page 23 infers 0.90 and 0.51 from within-pair variances of 48.4 and 236.1. Table 2.4's combined a² is 0.70.
+
+People: [[tinca-polderman]], [[danielle-posthuma]], [[thomas-bouchard]], [[bernie-devlin]], [[david-figlio]], [[claire-haworth]], [[oliver-davis]], [[gerald-mcclearn]], [[jon-martin-sundet]], [[anna-vinkhuyzen]], [[beben-benyamin]], [[wendy-johnson]].
