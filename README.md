@@ -1,38 +1,36 @@
 # Human nature, animal nature, and nature vs nurture
 
-A Next.js skeleton for a site about two related questions:
+A static GitHub Pages reading room for the sourced research in `research/`. The site compiles the wiki and `research/findings.tsv` into a zero-dependency HTML corpus. It does not invent placeholder essays.
 
-1. What, if anything, separates human nature from the nature of other animals?
-2. How much of behavior comes from nature (inherited disposition) and how much from nurture (experience and environment)?
+The published project site is intended for [https://acolyer13.github.io/nature-vs-nurture/](https://acolyer13.github.io/nature-vs-nurture/). Routing uses hash paths (`#/sources/...`) and relative `./` asset URLs so the same build works at that subdirectory.
 
-The layout, navigation, and routes are in place. Essays, studies, and citations are not. Each section is a placeholder marked TODO. Edit `lib/sections.ts` for the placeholder notes, then replace the placeholder pages under `app/` when the writing is ready.
+## What the site holds
 
-## Planned sections
+| View | Contents |
+| --- | --- |
+| Overview | Measured heritability, the twin-versus-DNA gap, and primate comparison experiments, drawn from ledger rows |
+| Explorer | All 60 real `findings.tsv` rows, filterable by status, question, cycle, and text |
+| Search | Client-side full-text search across syntheses, findings, sources, entities, concepts, and briefs |
+| Wiki | 3 syntheses, 37 sources, 27 entities, 10 concepts, plus the research brief, findings log, wiki index, and wiki log |
 
-| Route | Section | What it will hold |
-| --- | --- | --- |
-| `/` | Landing | Entry point and links into the sections |
-| `/overview` | Overview | The two questions, working definitions, and how the sections fit together |
-| `/human-nature` | Human nature | Claims about traits treated as distinctly human, and the limits of those claims |
-| `/animal-nature` | Animal nature | Behavior in other animals, and where comparison with humans helps or misleads |
-| `/nature-vs-nurture` | Nature vs nurture debate | The main positions, without a finished argument |
-| `/key-studies` | Key studies | Studies to discuss, once they are chosen |
-| `/sources` | Sources | Books, papers, and reference works |
+Legacy ledger files `research/research-brief.md`, `research/findings.tsv`, and `research/findings-log.md` stay provenance. The build reads them and does not rewrite them.
 
-## Run locally
+## Build
 
-Requires Node.js 20 or later.
+Requires Node.js 20 or later. No npm packages.
 
 ```bash
-npm install
-npm run dev
+node scripts/build.js
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-
-To check the production build:
+The compiler writes `_site/`, including `_site/.nojekyll`. Preview locally with any static server, for example:
 
 ```bash
-npm run build
-npm start
+python3 -m http.server --directory _site 8080
 ```
+
+Then open [http://localhost:8080](http://localhost:8080).
+
+## Deploy
+
+`.github/workflows/pages.yml` builds on pushes to `main`, on pull requests, and on `workflow_dispatch`. Pull request runs compile and verify the site. Configure, upload, and deploy steps run only when the event is not a pull request, so checks can pass before GitHub Pages is enabled.
