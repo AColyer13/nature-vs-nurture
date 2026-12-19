@@ -1,0 +1,3 @@
+# Eric Turkheimer
+
+Author of [[turkheimer-2000-three-laws]] and first author of [[turkheimer-2003-ses-iq]] and [[turkheimer-2017-norway]]. F025 and F026 on the 2000 page are KEEP, and F046–F048 on the 2003 page are KEEP. [[figlio-2017-florida-ses]] is a later Florida test of the SES interaction he is cited for. Its Table 1 A′ estimates are negative or include zero, on achievement tests rather than full-scale IQ. [[hanscombe-2012-teds-ses]] is an earlier UK test in 8,716 pairs. At the same age as the 2003 sample, age 7, its best-fitting model has no SES moderation of genetic variance. See [[three-laws-of-behavior-genetics]] and [[gene-environment-interaction]].
