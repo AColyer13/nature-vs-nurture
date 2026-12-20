@@ -1,0 +1,80 @@
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build static site
+        run: node scripts/build.js
+
+      - name: Verify build output
+        run: |
+          test -f _site/index.html
+          test -f _site/.nojekyll
+          test -f _site/assets/site.css
+          test -f _site/assets/site.js
+          test -f _site/assets/favicon.svg
+          test -f _site/data/corpus.json
+          grep -q 'href="./assets/site.css"' _site/index.html
+          grep -q 'src="./assets/site.js"' _site/index.html
+          node -e "
+            const fs = require('fs');
+            const html = fs.readFileSync('_site/index.html','utf8');
+            if (html.includes('href=\"/') || html.includes('src=\"/')) {
+              throw new Error('Absolute asset paths are not allowed');
+            }
+            const corpus = JSON.parse(fs.readFileSync('_site/data/corpus.json','utf8'));
+            const counts = corpus.meta.counts;
+            if (counts.syntheses !== 3) throw new Error('Expected 3 syntheses');
+            if (counts.sources !== 37) throw new Error('Expected 37 sources');
+            if (counts.entities !== 27) throw new Error('Expected 27 entities');
+            if (counts.concepts !== 10) throw new Error('Expected 10 concepts');
+            if (counts.findings !== 60) throw new Error('Expected 60 findings');
+            if (!corpus.pages.some(p => p.type === 'index')) throw new Error('Missing wiki index');
+            console.log('Build verified', counts);
+          "
+
+      - name: Configure Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
